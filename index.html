@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malachi Gore | Mechanical & Aerospace Engineering</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+
+  <!-- Header / Hero -->
+  <header class="max-w-5xl mx-auto px-6 py-16 border-b border-slate-800">
+    <p class="text-sky-400 font-mono text-sm uppercase tracking-wider">Mechanical &amp; Aerospace Engineering</p>
+    <h1 class="text-4xl sm:text-5xl font-bold mt-2">Malachi Gore</h1>
+    <p class="text-slate-400 mt-4 max-w-2xl text-lg">
+      Junior Mechanical Engineering student at the University of Houston (3.76 GPA, Aerospace &amp; Math Minors, Tau Beta Pi). Focused on spacecraft structures, FEA, RF/radar instrumentation, and electromechanical systems.
+    </p>
+    <div class="flex flex-wrap gap-4 mt-6 text-sm font-medium">
+      <a href="mailto:mtgore@cougarnet.uh.edu" class="bg-sky-500 hover:bg-sky-400 text-slate-950 px-4 py-2 rounded-md">Email Me</a>
+      <a href="https://linkedin.com/in/malachi-gore/" target="_blank" class="border border-slate-700 hover:border-slate-500 px-4 py-2 rounded-md">LinkedIn</a>
+      <a href="#projects" class="border border-slate-700 hover:border-slate-500 px-4 py-2 rounded-md">Projects</a>
+      <a href="#skills" class="border border-slate-700 hover:border-slate-500 px-4 py-2 rounded-md">Skills</a>
+    </div>
+  </header>
+
+  <!-- Projects Grid -->
+  <main id="projects" class="max-w-5xl mx-auto px-6 py-14 border-b border-slate-800">
+    <h2 class="text-2xl font-bold mb-8">Selected Engineering Projects</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <!-- Project 1 -->
+      <article class="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden flex flex-col justify-between">
+        <div>
+          <img src="images/cubesat-fea.png" alt="1U CubeSat Structural and Thermal FEA" class="w-full h-48 object-cover bg-slate-800" />
+          <div class="p-6">
+            <span class="text-xs font-mono text-sky-400">SUMMER 2026 • INDEPENDENT PROJECT</span>
+            <h3 class="text-xl font-bold mt-1">1U CubeSat Structural &amp; Thermal FEA</h3>
+            <p class="text-slate-400 text-sm mt-3">
+              Validated a 1U Al 6061-T6 CubeSat chassis in Autodesk Inventor under 10G lateral / 20G axial launch loads, 50G shock, and 233.15 K steady-state thermal conditions.
+            </p>
+            <ul class="text-sm text-slate-300 mt-4 space-y-1 list-disc list-inside">
+              <li><strong class="text-white">4.27</strong> Minimum Factor of Safety (64.4 MPa peak stress)</li>
+              <li><strong class="text-white">0.065 mm</strong> Maximum structural deflection</li>
+              <li><strong class="text-white">ΔT = 21.3 K</strong> Thermal gradient within limits</li>
+            </ul>
+          </div>
+        </div>
+        <div class="px-6 py-4 border-t border-slate-800 text-xs text-slate-400 font-mono">
+          Autodesk Inventor • FEA • GD&amp;T
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden flex flex-col justify-between">
+        <div>
+          <img src="images/usip-radar.png" alt="NASA USIP VII Radar and Python Toolchain" class="w-full h-48 object-cover bg-slate-800" />
+          <div class="p-6">
+            <span class="text-xs font-mono text-sky-400">JAN 2026 – PRESENT • NASA USIP VII</span>
+            <h3 class="text-xl font-bold mt-1">Dark Matter Radar &amp; Python Toolchain</h3>
+            <p class="text-slate-400 text-sm mt-3">
+              Undergraduate Researcher developing a Python validation pipeline across 1,900+ atmospheric records and architecting a 450 MHz passive radar receiver network (11 dBi Yagi, LNA, 5 SDRs).
+            </p>
+            <ul class="text-sm text-slate-300 mt-4 space-y-1 list-disc list-inside">
+              <li>Authored <strong class="text-white">PDR &amp; CDR</strong> mission documentation</li>
+              <li>Validated <strong class="text-white">dE/dz</strong> ionization profiles for Spring 2027 launch</li>
+            </ul>
+          </div>
+        </div>
+        <div class="px-6 py-4 border-t border-slate-800 text-xs text-slate-400 font-mono">
+          Python (NumPy, SciPy, Pandas) • RF / SDR • Systems Engineering
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden flex flex-col justify-between">
+        <div>
+          <img src="images/rover-suspension.png" alt="URC Mars Rover Rocker-Bogie Suspension" class="w-full h-48 object-cover bg-slate-800" />
+          <div class="p-6">
+            <span class="text-xs font-mono text-sky-400">OCT 2026 – PRESENT • UH ROBOTICS</span>
+            <h3 class="text-xl font-bold mt-1">URC Mars Rover Rocker-Bogie Suspension</h3>
+            <p class="text-slate-400 text-sm mt-3">
+              Designing and prototyping rocker-bogie suspension structures in Fusion 360, managing electromechanical packaging to meet University Rover Challenge mobility criteria.
+            </p>
+            <ul class="text-sm text-slate-300 mt-4 space-y-1 list-disc list-inside">
+              <li>Formulated static equilibrium equations for radial bearing loads</li>
+              <li>Optimized bearing span under strict subsystem mass limits</li>
+            </ul>
+          </div>
+        </div>
+        <div class="px-6 py-4 border-t border-slate-800 text-xs text-slate-400 font-mono">
+          Fusion 360 • Statics • Mechanical Packaging
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden flex flex-col justify-between">
+        <div>
+          <img src="images/ball-sorter.png" alt="MECE 2361 Automated Ball Sorter" class="w-full h-48 object-cover bg-slate-800" />
+          <div class="p-6">
+            <span class="text-xs font-mono text-sky-400">SPRING 2026 • MECE 2361</span>
+            <h3 class="text-xl font-bold mt-1">Automated Ball-Sorting Prototype</h3>
+            <p class="text-slate-400 text-sm mt-3">
+              Led a 6-person team integrating an Arduino control circuit (HC-SR04 + L298N) with a 3D-printed Archimedes screw elevator and dual DC motor drive.
+            </p>
+            <ul class="text-sm text-slate-300 mt-4 space-y-1 list-disc list-inside">
+              <li>Delivered at <strong class="text-white">38.5 oz</strong> (1.5 oz under weight limit)</li>
+              <li>Built under a <strong class="text-white">&lt;$50 BOM</strong> with Excel motor torque modeling</li>
+            </ul>
+          </div>
+        </div>
+        <div class="px-6 py-4 border-t border-slate-800 text-xs text-slate-400 font-mono">
+          Arduino • C++ • 3D Printing • Electromechanical Integration
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Skills & Certifications -->
+  <section id="skills" class="max-w-5xl mx-auto px-6 py-14">
+    <h2 class="text-2xl font-bold mb-6">Skills &amp; Certifications</h2>
+    <div class="grid sm:grid-cols-3 gap-6 text-sm">
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+        <h3 class="font-semibold text-sky-400 mb-2">CAD &amp; Simulation</h3>
+        <p class="text-slate-300 leading-relaxed">
+          Autodesk Inventor (Certified), AutoCAD (Certified), Fusion 360, Nastran, FEA (Stress &amp; Thermal), MATLAB
+        </p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+        <h3 class="font-semibold text-sky-400 mb-2">Systems &amp; Manufacturing</h3>
+        <p class="text-slate-300 leading-relaxed">
+          Systems Engineering, Verification &amp; Validation (V&amp;V), GD&amp;T, ASME Y14.5, Tolerance Stack-up, 3-Axis CNC
+        </p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+        <h3 class="font-semibold text-sky-400 mb-2">Programming &amp; Electronics</h3>
+        <p class="text-slate-300 leading-relaxed">
+          Python (NumPy, SciPy, Pandas), C, C++, Arduino IDE, Electromechanical Integration, Oscilloscopes
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="max-w-5xl mx-auto px-6 py-8 border-t border-slate-800 text-sm text-slate-500 flex flex-wrap justify-between gap-4">
+    <span>Malachi Gore • Houston, TX</span>
+    <span>mtgore@cougarnet.uh.edu</span>
+  </footer>
+
+</body>
+</html>
